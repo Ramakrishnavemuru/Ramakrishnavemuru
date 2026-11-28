@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,35:2563EB,70:007D9E,100:8B5CF6&amp;height=200&amp;section=header&amp;text=Vemuru%20Ramakrishna&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;animation=fadeIn" alt="Vemuru Ramakrishna — profile banner" width="100%" />
 
 # Hi, I’m Vemuru Ramakrishna
