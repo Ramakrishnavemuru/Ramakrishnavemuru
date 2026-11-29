@@ -1,176 +1,48 @@
-<!-- Profile portfolio | Vemuru Ramakrishna -->
-<div align="center">
+# Vemuru Ramakrishna
 
-<img src="assets/profile-identity.svg" width="100%" alt="Vemuru Ramakrishna — Cybersecurity, Applied AI and Software Engineering. Build with intent. Test with rigor. Secure by design." />
+**Cybersecurity, applied AI and software engineering** · India
 
-[Portfolio](https://my-portfolio-dusky-seven-14.vercel.app/) &nbsp; / &nbsp; [LinkedIn](https://linkedin.com/in/ramakrishnavemuru) &nbsp; / &nbsp; [Email](mailto:ramakrishnavemuru001@gmail.com) &nbsp; / &nbsp; [Repositories](https://github.com/Ramakrishnavemuru?tab=repositories)
+[Portfolio](https://my-portfolio-dusky-seven-14.vercel.app/) / [LinkedIn](https://linkedin.com/in/ramakrishnavemuru) / [Email](mailto:ramakrishnavemuru001@gmail.com)
 
-</div>
+I'm pursuing a B.Tech in Computer Science and Engineering (AI & ML) at SRM Institute of Science and Technology. I build web applications and AI tools, and I'm interested in what happens when those systems are used in ways their developers didn't anticipate.
 
-## 01 — Engineering perspective
+Security is a thread that runs through much of my work, from authentication and API design to vulnerability analysis and responsible disclosure.
 
-I work at the intersection of **cybersecurity, applied artificial intelligence and software engineering**. My interests span the entire system lifecycle: designing applications, understanding their attack surfaces, investigating weaknesses and building intelligent tools that make complex technical decisions easier.
+## Things I've built
 
-I am pursuing a B.Tech in Computer Science and Engineering, specializing in AI and Machine Learning, at SRM Institute of Science and Technology.
+**[Relaydot](https://github.com/Ramakrishnavemuru/Relaydot)** — A messaging and social platform with a shared backend for chats, feeds, communities and short-form video. React, TypeScript, FastAPI and WebSockets.
 
-| Research | Intelligence | Systems |
-| :--- | :--- | :--- |
-| Application and API security | Agentic AI and LLM engineering | Full-stack architecture |
-| Vulnerability analysis and secure code review | Retrieval-augmented generation and model evaluation | Real-time services and backend APIs |
-| Responsible disclosure and remediation | Machine learning and computer vision | Authentication and access control |
+**[School ERP](https://github.com/Ramakrishnavemuru/School-ERP)** — An educational management system with separate portals for administrators, principals, teachers, students and parents. FastAPI, SQLAlchemy and SQLite.
 
-## 02 — Selected engineering work
+**Sentinel** — A CVE intelligence agent that combines NVD data with semantic retrieval and evidence-linked vulnerability research. LangGraph, Weaviate and FastAPI.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Text2SQL Lab** — Experiments with Qwen2.5-1.5B-Instruct and QLoRA for natural-language-to-SQL generation, including schema-aware validation and a read-only SQLite playground.
 
-<sub>SECURITY INTELLIGENCE / 01</sub>
+**[Crop advisory project](https://github.com/Ramakrishnavemuru/crop-SIH-main)** — Agricultural interfaces and recommendation experiments.
 
-### Sentinel
+## Security notes
 
-AI-driven CVE intelligence with NVD integration, semantic retrieval, PDF RAG, OCR and evidence-linked investigation workflows.
+I use authorized labs and scoped assessments to study application security. I'm particularly interested in authentication, authorization boundaries, secure code review, dependency risks and how AI agents can support vulnerability analysis.
 
-`FastAPI` · `LangGraph` · `Weaviate` · `Groq` · `React`
+A few places to start:
 
-</td>
-<td width="50%" valign="top">
+- [Authentication vulnerability analysis](https://github.com/Ramakrishnavemuru/Web-App-Authentication-Vulnerability-Analysis) — assessment overview.
+- [Compiled](https://github.com/Ramakrishnavemuru/Compiled-CTF) — reverse engineering notes.
+- [TakeOver](https://github.com/Ramakrishnavemuru/TakeOver-CTF) — virtual host discovery and certificate analysis.
+- [W1seGuy](https://github.com/Ramakrishnavemuru/w1seguy-CTF) — a cryptography exercise.
 
-<sub>DISTRIBUTED APPLICATIONS / 02</sub>
+## Tools I work with
 
-### [Relaydot](https://github.com/Ramakrishnavemuru/Relaydot)
+| Area | Tools and languages |
+| --- | --- |
+| Application security | Burp Suite, Nmap, Wireshark, Nuclei, ffuf, SQLmap, Metasploit, Gobuster, Hydra, Subfinder, httpx |
+| Software | Python, JavaScript, TypeScript, C, C++, Java, SQL, Bash, PowerShell |
+| Web development | React, Next.js, FastAPI, Flask, HTML, CSS, REST APIs, JWT |
+| AI and data | LangGraph, RAG, Qwen, Groq, LoRA, QLoRA, TensorFlow, scikit-learn, Pandas, NumPy |
+| Storage | PostgreSQL, MySQL, SQLite, Weaviate |
+| Development | Linux, Kali Linux, Git, Jupyter, Colab, VS Code, PyCharm, Vercel, Render, Railway |
+| Analysis | Power BI, Excel, Matplotlib, Seaborn |
 
-Unified messaging, social feeds and communities with real-time communication, account security, stories and creator features.
+I'm open to collaborating on security reviews, bug fixes and engineering projects where the reasoning behind a change matters as much as the change itself.
 
-`React` · `TypeScript` · `FastAPI` · `WebSockets` · `SQLAlchemy`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-<sub>APPLIED LANGUAGE MODELS / 03</sub>
-
-### Text2SQL Lab
-
-Natural-language-to-SQL experiments comparing Qwen2.5-1.5B-Instruct and QLoRA, with schema-aware validation and a read-only SQLite playground.
-
-`Qwen` · `QLoRA` · `Python` · `SQLite`
-
-</td>
-<td valign="top">
-
-<sub>ENTERPRISE SOFTWARE / 04</sub>
-
-### [School ERP](https://github.com/Ramakrishnavemuru/School-ERP)
-
-Role-based educational management platform supporting administrators, principals, teachers, students and parents.
-
-`FastAPI` · `SQLAlchemy` · `SQLite` · `JavaScript`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-<sub>APPLICATION SECURITY / 05</sub>
-
-### [Authentication Vulnerability Analysis](https://github.com/Ramakrishnavemuru/Web-App-Authentication-Vulnerability-Analysis)
-
-Web authentication security assessment with vulnerability identification, impact analysis and remediation recommendations.
-
-`Burp Suite` · `Web Security` · `Technical Reporting`
-
-</td>
-<td valign="top">
-
-<sub>APPLIED MACHINE LEARNING / 06</sub>
-
-### BroFarmAI
-
-Agricultural decision support combining crop recommendations, yield prediction, plant disease classification, weather and market information.
-
-`Python` · `Machine Learning` · `CNN` · `FastAPI`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Additional engineering explorations</b></summary>
-
-- **Enterprise Web Application Security Testing Platform** — authorized web and API assessment automation, access-control testing and structured vulnerability reporting.
-- **Prawn Aquaculture** — AI and IoT-based monitoring for prawn count estimation, disease detection and water quality.
-- [**Personal portfolio**](https://github.com/Ramakrishnavemuru/My-Portfolio) — web-based developer portfolio.
-
-</details>
-
-## 03 — Security research practice
-
-I approach security as an engineering discipline: establish scope, validate evidence, assess actual impact and recommend practical fixes. My work emphasizes authorized testing and responsible disclosure.
-
-| Area | Focus |
-| :--- | :--- |
-| Application security | OWASP Top 10, authentication, session management, access control |
-| API security | Authorization boundaries, REST API assessment, input validation |
-| Software assurance | Secure code review, dependency analysis, vulnerability triage |
-| Security automation | Attack-surface mapping, CVE intelligence and repeatable assessment workflows |
-| Research interests | LLM security, agentic AI security and security-focused automation |
-
-**Research workflow**
-
-```text
-Scope → Understand → Assess → Validate → Document → Remediate
-```
-
-Security learning resources: [PortSwigger Academy](https://portswigger.net/web-security) · [Hack The Box](https://www.hackthebox.com/) · [TryHackMe](https://tryhackme.com/)
-
-Disclosure platforms: [HackerOne](https://www.hackerone.com/) · [Bugcrowd](https://www.bugcrowd.com/) · [YesWeHack](https://www.yeswehack.com/)
-
-## 04 — Technical toolkit
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,react,nextjs,fastapi,flask,tensorflow,sklearn,postgres,mysql,sqlite,linux,git,kali&amp;perline=9" alt="Python, JavaScript, TypeScript, C, C++, Java, React, Next.js, FastAPI, Flask, TensorFlow, scikit-learn, PostgreSQL, MySQL, SQLite, Linux, Git and Kali Linux" />
-
-| Discipline | Technologies and methods |
-| :--- | :--- |
-| Programming | Python, JavaScript, TypeScript, C, C++, Java, SQL, Bash, PowerShell |
-| Application engineering | React, Next.js, HTML, CSS, FastAPI, Flask, REST APIs, JWT |
-| AI and data | TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, LangGraph, Qwen, Groq, RAG, LoRA, QLoRA |
-| Data infrastructure | PostgreSQL, MySQL, SQLite, Weaviate |
-| Security tooling | Burp Suite, Nmap, Wireshark, Metasploit, SQLmap, Nuclei, Subfinder, httpx, Gobuster, Hydra, ffuf |
-| Developer workflow | Git, GitHub, Linux, Kali Linux, VS Code, PyCharm, Jupyter, Colab, Vercel, Render, Railway |
-| Analytics | Power BI, Excel |
-
-## 05 — Open-source direction
-
-I am interested in contributing through security-focused code reviews, issue investigation, bug fixes, documentation and software hardening. I value reproducible findings, maintainable changes and clear communication with maintainers.
-
-[Explore public repositories →](https://github.com/Ramakrishnavemuru?tab=repositories)
-
-## 06 — Development activity
-
-<div align="center">
-<a href="https://github.com/Ramakrishnavemuru">
-<img src="https://github-readme-stats.vercel.app/api?username=Ramakrishnavemuru&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent&amp;hide_border=true&amp;include_all_commits=true" width="48%" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/Ramakrishnavemuru?tab=repositories">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramakrishnavemuru&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;langs_count=6" width="40%" alt="Repository language distribution" />
-</a>
-
-<sub>Language distribution describes repository code, not proficiency. Statistics depend on the external service.</sub>
-
-[Native contribution history](https://github.com/Ramakrishnavemuru)
-
-</div>
-
----
-
-<div align="center">
-
-**Interested in security research, applied AI or collaborative engineering?**
-
-[Get in touch](mailto:ramakrishnavemuru001@gmail.com) &nbsp; · &nbsp; [Visit portfolio](https://my-portfolio-dusky-seven-14.vercel.app/) &nbsp; · &nbsp; [Connect on LinkedIn](https://linkedin.com/in/ramakrishnavemuru)
-
-<sub>BUILD WITH INTENT &nbsp; / &nbsp; TEST WITH RIGOR &nbsp; / &nbsp; SECURE BY DESIGN</sub>
-
-</div>
+[Browse my repositories](https://github.com/Ramakrishnavemuru?tab=repositories)
