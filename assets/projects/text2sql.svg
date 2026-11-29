@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="148" viewBox="0 0 420 148" role="img" aria-labelledby="title desc">
+<title id="title">Text2SQL Lab</title><desc id="desc">Qwen model comparison &amp; SQL validation. Qwen · QLoRA · SQLite · Python. Coming soon.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1823"/><stop offset="1" stop-color="#102a39"/></linearGradient><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#7bc5d7" stroke-opacity=".07"/></pattern></defs>
+<rect x="1" y="1" width="418" height="146" rx="12" fill="url(#bg)" stroke="#355266"/><rect x="1" y="1" width="418" height="146" rx="12" fill="url(#grid)"/>
+<path d="M15 14v120" stroke="#32b9d4" stroke-width="2.5" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="29" y="27" font-size="10" letter-spacing="1.1" fill="#67d8f2" font-family="monospace">06 / COMING SOON</text>
+<text x="29" y="57" font-size="23" font-weight="700" fill="#f0f6fc">Text2SQL Lab</text>
+<text x="29" y="82" font-size="12.6" fill="#d0dce5">Qwen model comparison &amp; SQL validation</text>
+<text x="29" y="102" font-size="11.4" fill="#a5bdcc">Qwen · QLoRA · SQLite · Python</text>
+<text x="29" y="127" font-size="11" font-weight="700" fill="#67d8f2">NOT YET PUBLISHED</text></g>
+<g transform="translate(348 23) scale(.9)" stroke="#67d8f2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".85"><ellipse cx="27" cy="8" rx="22" ry="7"/><path d="M5 8v29c0 9 44 9 44 0V8M5 22c0 9 44 9 44 0"/><path d="M20 30l-5 5 5 5M34 30l5 5-5 5M29 29l-4 12"/></g></svg>

@@ -1,111 +1,143 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0D1117%2C48%3A164E83%2C100%3A087E9C&amp;height=220&amp;section=header&amp;text=Vemuru%20Ramakrishna&amp;fontSize=42&amp;fontColor=F0F6FC&amp;animation=fadeIn&amp;fontAlignY=40" alt="Vemuru Ramakrishna" width="100%" />
 </p>
-<h2 align="center">Hi, I'm Vemuru Ramakrishna</h2>
 <p align="center"><strong>AI/ML Developer · Cybersecurity Researcher · Full Stack Developer</strong></p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&amp;size=20&amp;duration=3200&amp;pause=1100&amp;color=1689B0&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=45&amp;lines=Artificial%20Intelligence%20%26%20Machine%20Learning%3BCybersecurity%20%26%20Security%20Research%3BFull%20Stack%20Development%3BAgentic%20AI%20%26%20LLM%20Engineering%3BApplication%20%26%20API%20Security%3BSecurity%20Automation%3BOpen%20Source%20Enthusiast%3BBuilding%20Intelligent%20%26%20Secure%20Systems" alt="Interests: Artificial Intelligence &amp; Machine Learning, Cybersecurity &amp; Security Research, Full Stack Development, Agentic AI &amp; LLM Engineering, Application &amp; API Security, Security Automation, Open Source Enthusiast, Building Intelligent &amp; Secure Systems" width="560" />
 </p>
 
-## A little about me
+<p align="center">
+  <a href="#projects"><img src="https://img.shields.io/badge/Projects-164E83?style=for-the-badge" alt="Projects" /></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Skills-164E83?style=for-the-badge" alt="Skills" /></a>
+  <a href="#security-research"><img src="https://img.shields.io/badge/Research-164E83?style=for-the-badge" alt="Research" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-164E83?style=for-the-badge" alt="Activity" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/Connect-164E83?style=for-the-badge" alt="Connect" /></a>
+</p>
 
-I'm studying Computer Science and Engineering, with a specialization in Artificial Intelligence and Machine Learning, at SRM Institute of Science and Technology, India. I enjoy building applications and looking closely at the parts that can fail: how a backend handles data, how an access check is enforced, or how a model behaves when the input changes.
+<p align="center"><b>B.Tech CSE (AI &amp; ML)</b> · SRM Institute of Science and Technology · India</p>
 
-Right now I'm exploring agentic workflows, RAG, LLM security and security automation. I'm always interested in discussing Python, FastAPI, React, REST APIs and practical security research, especially when there is a real problem to solve together.
+## Projects
 
-## Areas I work in
+<p align="center">
+  <a href="https://github.com/Ramakrishnavemuru/Relaydot"><img src="assets/projects/relaydot.svg" width="48%" alt="Relaydot — Messaging, communities &amp; social feeds" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/School-ERP"><img src="assets/projects/school-erp.svg" width="48%" alt="School ERP — Five portals for academic workflows" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Ramakrishnavemuru/crop-SIH-main"><img src="assets/projects/crop-advisory.svg" width="48%" alt="Crop advisory — Farmer interface &amp; soil experiments" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/Quantum-Secure-Web3"><img src="assets/projects/quantum-web3.svg" width="48%" alt="Quantum Secure Web3 — Experimental blockchain &amp; key management" /></a>
+</p>
 
-| Models & data | Application security | Software systems |
-| :--- | :--- | :--- |
-| ML, deep learning, NLP, computer vision | Web & API security, OWASP Top 10, network security | Full stack & backend development, REST APIs |
-| Generative models, LLMs, agentic workflows, RAG | Authorized penetration testing, authentication, authorization, access control | Databases, object-oriented programming |
-| Embeddings, semantic search, LoRA/QLoRA, evaluation | Secure code review, vulnerability assessment, triage, automation, remediation and disclosure | Data structures, algorithms, operating systems |
+<details open>
+<summary><b>In the works</b> — upcoming repositories</summary>
 
-## Technology stack
+<p align="center">
+  <img src="assets/projects/sentinel.svg" width="48%" alt="Sentinel — Coming soon" />
+  <img src="assets/projects/text2sql.svg" width="48%" alt="Text2SQL Lab — Coming soon" />
+</p>
 
-<h4 align="center">Languages</h4>
+</details>
+
+## Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,react,fastapi,tensorflow,kali,postgres,linux,git&amp;theme=dark&amp;perline=9" alt="Python, TypeScript, React, FastAPI, TensorFlow, Kali Linux, PostgreSQL, Linux and Git" />
+</p>
+
+<details>
+<summary><b>Programming languages</b> — click to expand</summary>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cc%2Ccpp%2Cjava%2Cbash%2Cpowershell&amp;theme=dark&amp;perline=8" alt="Python, JavaScript, TypeScript, C, C++, Java, Bash, PowerShell" /><br />
   <img src="https://img.shields.io/badge/SQL-183548?style=flat-square&amp;logoColor=white" alt="SQL" />
 </p>
-<h4 align="center">Frontend & backend</h4>
+
+Python, JavaScript, TypeScript, C, C++, Java, SQL, Bash and PowerShell.
+
+</details>
+
+<details>
+<summary><b>Frontend &amp; backend</b> — click to expand</summary>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cnextjs%2Cfastapi%2Cflask&amp;theme=dark&amp;perline=8" alt="HTML5, CSS3, React, Next.js, FastAPI, Flask" /><br />
   <img src="https://img.shields.io/badge/REST%20APIs-183548?style=flat-square&amp;logoColor=white" alt="REST APIs" /> <img src="https://img.shields.io/badge/JWT-183548?style=flat-square&amp;logoColor=white" alt="JWT" />
 </p>
-<h4 align="center">Models & analytics</h4>
+
+REST APIs, JWT, object-oriented programming, data structures, algorithms and operating systems.
+
+</details>
+
+<details>
+<summary><b>Machine learning &amp; data</b> — click to expand</summary>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tensorflow%2Csklearn&amp;theme=dark&amp;perline=8" alt="TensorFlow and scikit-learn" /><br />
   <img src="https://img.shields.io/badge/NumPy-183548?style=flat-square&amp;logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-183548?style=flat-square&amp;logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Matplotlib-183548?style=flat-square&amp;logoColor=white" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Seaborn-183548?style=flat-square&amp;logoColor=white" alt="Seaborn" /> <img src="https://img.shields.io/badge/LangGraph-183548?style=flat-square&amp;logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/Qwen-183548?style=flat-square&amp;logoColor=white" alt="Qwen" /> <img src="https://img.shields.io/badge/Groq-183548?style=flat-square&amp;logoColor=white" alt="Groq" /> <img src="https://img.shields.io/badge/RAG-183548?style=flat-square&amp;logoColor=white" alt="RAG" /> <img src="https://img.shields.io/badge/LoRA-183548?style=flat-square&amp;logoColor=white" alt="LoRA" /> <img src="https://img.shields.io/badge/QLoRA-183548?style=flat-square&amp;logoColor=white" alt="QLoRA" />
 </p>
-<h4 align="center">Databases & vector stores</h4>
+
+ML, deep learning, NLP, computer vision, LLMs, agentic workflows, RAG, embeddings, semantic search, fine-tuning and model evaluation.
+
+</details>
+
+<details>
+<summary><b>Databases &amp; vector stores</b> — click to expand</summary>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite&amp;theme=dark&amp;perline=8" alt="MySQL, PostgreSQL, SQLite" /><br />
   <img src="https://img.shields.io/badge/Weaviate-183548?style=flat-square&amp;logoColor=white" alt="Weaviate" />
 </p>
-<h4 align="center">Security toolkit</h4>
+
+Relational databases and semantic retrieval.
+
+</details>
+
+<details>
+<summary><b>Cybersecurity toolkit</b> — click to expand</summary>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kali&amp;theme=dark&amp;perline=8" alt="Kali Linux" /><br />
   <img src="https://img.shields.io/badge/Burp%20Suite-183548?style=flat-square&amp;logoColor=white" alt="Burp Suite" /> <img src="https://img.shields.io/badge/Nmap-183548?style=flat-square&amp;logoColor=white" alt="Nmap" /> <img src="https://img.shields.io/badge/Wireshark-183548?style=flat-square&amp;logoColor=white" alt="Wireshark" /> <img src="https://img.shields.io/badge/Metasploit-183548?style=flat-square&amp;logoColor=white" alt="Metasploit" /> <img src="https://img.shields.io/badge/SQLmap-183548?style=flat-square&amp;logoColor=white" alt="SQLmap" /> <img src="https://img.shields.io/badge/Nuclei-183548?style=flat-square&amp;logoColor=white" alt="Nuclei" /> <img src="https://img.shields.io/badge/Subfinder-183548?style=flat-square&amp;logoColor=white" alt="Subfinder" /> <img src="https://img.shields.io/badge/httpx-183548?style=flat-square&amp;logoColor=white" alt="httpx" /> <img src="https://img.shields.io/badge/Gobuster-183548?style=flat-square&amp;logoColor=white" alt="Gobuster" /> <img src="https://img.shields.io/badge/Hydra-183548?style=flat-square&amp;logoColor=white" alt="Hydra" /> <img src="https://img.shields.io/badge/ffuf-183548?style=flat-square&amp;logoColor=white" alt="ffuf" />
 </p>
-<h4 align="center">Development & deployment</h4>
+
+Authorized web and API testing, OWASP Top 10, authentication, access control, secure code review, network security, triage and responsible disclosure.
+
+</details>
+
+<details>
+<summary><b>Development &amp; deployment</b> — click to expand</summary>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Cvscode%2Cpycharm%2Cvercel&amp;theme=dark&amp;perline=8" alt="Git, GitHub, Linux, VS Code, PyCharm, Vercel" /><br />
   <img src="https://img.shields.io/badge/Jupyter-183548?style=flat-square&amp;logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Google%20Colab-183548?style=flat-square&amp;logoColor=white" alt="Google Colab" /> <img src="https://img.shields.io/badge/Render-183548?style=flat-square&amp;logoColor=white" alt="Render" /> <img src="https://img.shields.io/badge/Railway-183548?style=flat-square&amp;logoColor=white" alt="Railway" /> <img src="https://img.shields.io/badge/Power%20BI-183548?style=flat-square&amp;logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/Excel-183548?style=flat-square&amp;logoColor=white" alt="Excel" />
 </p>
 
-## Selected projects
+Version control, Linux, notebooks, deployment and analytics.
 
-A mix of application development, security research and model experiments.
+</details>
 
-### [Relaydot](https://github.com/Ramakrishnavemuru/Relaydot)
+## Security research
 
-A social platform with messaging, communities, public posts and short videos; shared accounts and live updates.
+| [Authentication review](https://github.com/Ramakrishnavemuru/Web-App-Authentication-Vulnerability-Analysis) | [Compiled](https://github.com/Ramakrishnavemuru/Compiled-CTF) | [TakeOver](https://github.com/Ramakrishnavemuru/TakeOver-CTF) | [W1seGuy](https://github.com/Ramakrishnavemuru/w1seguy-CTF) |
+| :--- | :--- | :--- | :--- |
+| Web security | Reverse engineering | Reconnaissance | Cryptography |
 
-<img src="https://img.shields.io/badge/React-183548?style=flat-square&amp;logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-183548?style=flat-square&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/FastAPI-183548?style=flat-square&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/WebSockets-183548?style=flat-square&amp;logoColor=white" alt="WebSockets" />
+<details>
+<summary><b>Research interests &amp; platforms</b></summary>
 
-### [School ERP](https://github.com/Ramakrishnavemuru/School-ERP)
+- Independent research · Authorized security assessments · Responsible disclosure
+- Web & API security · Vulnerability intelligence · Secure code review
+- Open-source auditing · Bug fixes · Security improvements · Documentation
 
-Five role-based portals for academic workflows, attendance, grades and institutional administration.
+[TryHackMe](https://tryhackme.com/Anonymous.hacrr) · [HackerOne](https://www.hackerone.com/) · [Bugcrowd](https://www.bugcrowd.com/) · [YesWeHack](https://www.yeswehack.com/) · [Hack The Box](https://www.hackthebox.com/) · [PortSwigger Academy](https://portswigger.net/web-security)
 
-<img src="https://img.shields.io/badge/FastAPI-183548?style=flat-square&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-183548?style=flat-square&amp;logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/SQLite-183548?style=flat-square&amp;logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/JavaScript-183548?style=flat-square&amp;logoColor=white" alt="JavaScript" />
+</details>
 
-### [Crop advisory](https://github.com/Ramakrishnavemuru/crop-SIH-main)
+<details>
+<summary><b>A little about me</b></summary>
 
-KrishiVaani, a farmer-facing interface, alongside soil recommendation experiments. Some screens are prototypes.
+I build applications and study how they behave when things go wrong. I'm currently exploring agentic workflows, LLM security, RAG and security automation, and I'm open to collaborating on software and security projects.
 
-<img src="https://img.shields.io/badge/HTML-183548?style=flat-square&amp;logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-183548?style=flat-square&amp;logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-183548?style=flat-square&amp;logoColor=white" alt="JavaScript" />
-
-### [Quantum Secure Web3](https://github.com/Ramakrishnavemuru/Quantum-Secure-Web3)
-
-Experimental blockchain architecture with key management and post-quantum cryptography integrations. Not independently verified for quantum resistance.
-
-<img src="https://img.shields.io/badge/React-183548?style=flat-square&amp;logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Node.js-183548?style=flat-square&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Solidity-183548?style=flat-square&amp;logoColor=white" alt="Solidity" /> <img src="https://img.shields.io/badge/OQS-183548?style=flat-square&amp;logoColor=white" alt="OQS" />
-
-### Sentinel · Coming soon
-
-CVE intelligence platform built around NVD data, semantic retrieval and agent-assisted investigations. The repository is not public yet; I plan to publish it soon.
-
-<img src="https://img.shields.io/badge/Python-183548?style=flat-square&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-183548?style=flat-square&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/LangGraph-183548?style=flat-square&amp;logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/Weaviate-183548?style=flat-square&amp;logoColor=white" alt="Weaviate" />
-
-### Text2SQL Lab · Coming soon
-
-Model comparison experiment with Qwen2.5-1.5B-Instruct, QLoRA, schema-aware SQL validation and a read-only SQLite playground. I plan to upload the repository soon.
-
-<img src="https://img.shields.io/badge/Qwen-183548?style=flat-square&amp;logoColor=white" alt="Qwen" /> <img src="https://img.shields.io/badge/QLoRA-183548?style=flat-square&amp;logoColor=white" alt="QLoRA" /> <img src="https://img.shields.io/badge/SQLite-183548?style=flat-square&amp;logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Python-183548?style=flat-square&amp;logoColor=white" alt="Python" />
-
-## Security research & open source
-
-My security interests include independent research, responsible vulnerability disclosure, authorized web and API assessments, open-source auditing and vulnerability intelligence. I care about reproducible evidence, clear technical reports and fixes that address the underlying problem.
-
-A few public notes:
-
-- [Web application authentication review](https://github.com/Ramakrishnavemuru/Web-App-Authentication-Vulnerability-Analysis) — assessment overview, not the full confidential report.
-- [Compiled](https://github.com/Ramakrishnavemuru/Compiled-CTF) — reverse engineering notes; [TakeOver](https://github.com/Ramakrishnavemuru/TakeOver-CTF) — reconnaissance and certificate analysis; [W1seGuy](https://github.com/Ramakrishnavemuru/w1seguy-CTF) — a cryptography lab.
-
-Resources I follow or explore: [HackerOne](https://www.hackerone.com/), [Bugcrowd](https://www.bugcrowd.com/), [YesWeHack](https://www.yeswehack.com/), [TryHackMe](https://tryhackme.com/Anonymous.hacrr), [Hack The Box](https://www.hackthebox.com/) and [PortSwigger Web Security Academy](https://portswigger.net/web-security).
-
-I'm open to investigating issues, fixing bugs, improving code quality and security, and writing documentation for open-source projects.
+</details>
 
 ## GitHub activity
 
