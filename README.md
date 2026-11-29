@@ -1,48 +1,38 @@
-# Vemuru Ramakrishna
+![Vemuru Ramakrishna — Notes from the workbench](assets/profile-identity.svg)
 
-**Cybersecurity, applied AI and software engineering** · India
+[Portfolio](https://my-portfolio-dusky-seven-14.vercel.app/) · [LinkedIn](https://linkedin.com/in/ramakrishnavemuru) · [Email](mailto:ramakrishnavemuru001@gmail.com)
 
-[Portfolio](https://my-portfolio-dusky-seven-14.vercel.app/) / [LinkedIn](https://linkedin.com/in/ramakrishnavemuru) / [Email](mailto:ramakrishnavemuru001@gmail.com)
+I'm a computer science student at SRM Institute of Science and Technology. Most of my time with code goes into two things: building applications and looking for the assumptions that make them fail. Lately that has meant working on authentication, API security and vulnerability research alongside my software projects.
 
-I'm pursuing a B.Tech in Computer Science and Engineering (AI & ML) at SRM Institute of Science and Technology. I build web applications and AI tools, and I'm interested in what happens when those systems are used in ways their developers didn't anticipate.
+## On my workbench
 
-Security is a thread that runs through much of my work, from authentication and API design to vulnerability analysis and responsible disclosure.
+| Project | What I worked on |
+| --- | --- |
+| [Relaydot](https://github.com/Ramakrishnavemuru/Relaydot) | Messaging, communities, public posts and short videos on a shared backend. React, TypeScript, FastAPI and WebSockets. |
+| [School ERP](https://github.com/Ramakrishnavemuru/School-ERP) | Separate portals for five kinds of users, with academic workflows and role-based permissions. |
+| Sentinel | CVE research with NVD data, semantic retrieval, LangGraph and Weaviate. |
+| Text2SQL Lab | Qwen2.5-1.5B-Instruct and QLoRA experiments, with schema validation and a read-only SQLite playground. |
+| [Crop advisory](https://github.com/Ramakrishnavemuru/crop-SIH-main) | Agricultural interfaces and recommendation experiments. |
 
-## Things I've built
+## From the security side
 
-**[Relaydot](https://github.com/Ramakrishnavemuru/Relaydot)** — A messaging and social platform with a shared backend for chats, feeds, communities and short-form video. React, TypeScript, FastAPI and WebSockets.
+I work with scoped assessments and practice labs, and prefer findings that can be reproduced and explained clearly. Authentication and access control are two areas I keep coming back to.
 
-**[School ERP](https://github.com/Ramakrishnavemuru/School-ERP)** — An educational management system with separate portals for administrators, principals, teachers, students and parents. FastAPI, SQLAlchemy and SQLite.
-
-**Sentinel** — A CVE intelligence agent that combines NVD data with semantic retrieval and evidence-linked vulnerability research. LangGraph, Weaviate and FastAPI.
-
-**Text2SQL Lab** — Experiments with Qwen2.5-1.5B-Instruct and QLoRA for natural-language-to-SQL generation, including schema-aware validation and a read-only SQLite playground.
-
-**[Crop advisory project](https://github.com/Ramakrishnavemuru/crop-SIH-main)** — Agricultural interfaces and recommendation experiments.
-
-## Security notes
-
-I use authorized labs and scoped assessments to study application security. I'm particularly interested in authentication, authorization boundaries, secure code review, dependency risks and how AI agents can support vulnerability analysis.
-
-A few places to start:
-
-- [Authentication vulnerability analysis](https://github.com/Ramakrishnavemuru/Web-App-Authentication-Vulnerability-Analysis) — assessment overview.
-- [Compiled](https://github.com/Ramakrishnavemuru/Compiled-CTF) — reverse engineering notes.
-- [TakeOver](https://github.com/Ramakrishnavemuru/TakeOver-CTF) — virtual host discovery and certificate analysis.
+- [Authentication assessment](https://github.com/Ramakrishnavemuru/Web-App-Authentication-Vulnerability-Analysis) — overview of a web application review.
+- [Compiled](https://github.com/Ramakrishnavemuru/Compiled-CTF) — reverse engineering.
+- [TakeOver](https://github.com/Ramakrishnavemuru/TakeOver-CTF) — reconnaissance and certificate analysis.
 - [W1seGuy](https://github.com/Ramakrishnavemuru/w1seguy-CTF) — a cryptography exercise.
 
-## Tools I work with
+## Tools within reach
 
-| Area | Tools and languages |
-| --- | --- |
-| Application security | Burp Suite, Nmap, Wireshark, Nuclei, ffuf, SQLmap, Metasploit, Gobuster, Hydra, Subfinder, httpx |
-| Software | Python, JavaScript, TypeScript, C, C++, Java, SQL, Bash, PowerShell |
-| Web development | React, Next.js, FastAPI, Flask, HTML, CSS, REST APIs, JWT |
-| AI and data | LangGraph, RAG, Qwen, Groq, LoRA, QLoRA, TensorFlow, scikit-learn, Pandas, NumPy |
-| Storage | PostgreSQL, MySQL, SQLite, Weaviate |
-| Development | Linux, Kali Linux, Git, Jupyter, Colab, VS Code, PyCharm, Vercel, Render, Railway |
-| Analysis | Power BI, Excel, Matplotlib, Seaborn |
+**Security:** Burp Suite, Nmap, Wireshark, Nuclei, ffuf, SQLmap, Metasploit, Gobuster, Hydra, Subfinder, httpx.
 
-I'm open to collaborating on security reviews, bug fixes and engineering projects where the reasoning behind a change matters as much as the change itself.
+**Languages:** Python, JavaScript, TypeScript, C, C++, Java, SQL, Bash, PowerShell.
 
-[Browse my repositories](https://github.com/Ramakrishnavemuru?tab=repositories)
+**Development:** React, Next.js, FastAPI, Flask, HTML, CSS, REST APIs, JWT, PostgreSQL, MySQL, SQLite, Git, Linux, Kali Linux, VS Code, PyCharm, Vercel, Render, Railway.
+
+**Data and models:** LangGraph, RAG, Qwen, Groq, LoRA, QLoRA, TensorFlow, scikit-learn, Pandas, NumPy, Weaviate, Jupyter, Colab, Power BI, Excel, Matplotlib, Seaborn.
+
+If you're working on a security review or a software project and think I can help, feel free to reach out.
+
+[All repositories →](https://github.com/Ramakrishnavemuru?tab=repositories)
