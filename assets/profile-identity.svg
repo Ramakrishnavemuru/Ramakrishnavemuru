@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title desc">
+<title id="title">Vemuru Ramakrishna | Engineering at the intersection of intelligence and security</title>
+<desc id="desc">An editorial dark navy profile banner with a geometric network motif and teal accents.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c2c"/><stop offset="1" stop-color="#08111e"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a8c1d2" stroke-opacity=".08"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#29cfbb" stop-opacity=".22"/><stop offset="1" stop-color="#29cfbb" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="958" height="288" rx="15" fill="url(#bg)" stroke="#34485c"/>
+<rect x="1" y="1" width="958" height="288" rx="15" fill="url(#grid)"/>
+<circle cx="780" cy="138" r="140" fill="url(#glow)"/>
+<g fill="none" stroke="#4b7c8a" stroke-width="1">
+ <circle cx="780" cy="142" r="105" stroke-dasharray="3 7"/><circle cx="780" cy="142" r="81"/><circle cx="780" cy="142" r="54"/>
+ <path d="M780 37v210M675 142h210M706 68l148 148M706 216L854 68" stroke-opacity=".5"/>
+ <path d="M780 61l70 121h-140zM780 223l-70-121h140z" stroke="#63dcca" stroke-opacity=".7"/>
+ <path d="M780 61L850 182 710 182 780 61M780 223L850 102 710 102 780 223" stroke-opacity=".5"/>
+</g>
+<g fill="#82e6d4"><circle cx="780" cy="61" r="4"/><circle cx="850" cy="182" r="4"/><circle cx="710" cy="182" r="4"/><circle cx="780" cy="223" r="4"/><circle cx="850" cy="102" r="4"/><circle cx="710" cy="102" r="4"/></g>
+<circle cx="780" cy="142" r="24" fill="#112b37" stroke="#82e6d4"/>
+<text x="780" y="148" fill="#e2faf5" font-size="16" text-anchor="middle" font-family="monospace" font-weight="bold">VR</text>
+<g font-family="Arial, Helvetica, sans-serif">
+ <rect x="40" y="36" width="27" height="3" rx="1.5" fill="#82e6d4"/>
+ <text x="79" y="42" fill="#82e6d4" font-family="monospace" font-size="13" letter-spacing="2">ENGINEERING PORTFOLIO / INDIA</text>
+ <text x="40" y="111" fill="#f5f7fb" font-size="48" font-weight="700" letter-spacing="-1.2">Vemuru Ramakrishna</text>
+ <text x="42" y="151" fill="#d4e1ec" font-size="21">Cybersecurity · Applied AI · Software Engineering</text>
+ <text x="42" y="186" fill="#a6b9cb" font-size="17">Build with intent. Test with rigor. Secure by design.</text>
+ <path d="M42 215H622" stroke="#42566a"/>
+ <text x="42" y="244" fill="#82e6d4" font-family="monospace" font-size="13" letter-spacing="1">01 / RESEARCH</text>
+ <text x="230" y="244" fill="#82e6d4" font-family="monospace" font-size="13" letter-spacing="1">02 / INTELLIGENCE</text>
+ <text x="448" y="244" fill="#82e6d4" font-family="monospace" font-size="13" letter-spacing="1">03 / SYSTEMS</text>
+</g>
+</svg>
