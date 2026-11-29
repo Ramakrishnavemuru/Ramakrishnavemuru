@@ -20,10 +20,10 @@
 
 <p align="center">
   <a href="https://github.com/Ramakrishnavemuru/Relaydot"><img src="assets/projects/relaydot.svg" width="48%" alt="Relaydot — Messaging, communities &amp; social feeds" /></a>
-  <a href="https://github.com/Ramakrishnavemuru/School-ERP"><img src="assets/projects/school-erp.svg" width="48%" alt="School ERP — Five portals for academic workflows" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/School-ERP"><img src="assets/projects/school-erp.svg" width="48%" alt="SaaS ERP — Five portals for academic workflows" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Ramakrishnavemuru/crop-SIH-main"><img src="assets/projects/crop-advisory.svg" width="48%" alt="Crop advisory — Farmer interface &amp; soil experiments" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/crop-SIH-main"><img src="assets/projects/crop-advisory.svg" width="48%" alt="KrishiVaani — Farmer interface &amp; soil experiments" /></a>
   <a href="https://github.com/Ramakrishnavemuru/Quantum-Secure-Web3"><img src="assets/projects/quantum-web3.svg" width="48%" alt="Quantum Secure Web3 — Experimental blockchain &amp; key management" /></a>
 </p>
 
