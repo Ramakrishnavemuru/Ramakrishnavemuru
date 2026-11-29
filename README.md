@@ -120,10 +120,6 @@ I'm open to investigating issues, fixing bugs, improving code quality and securi
   <a href="https://github.com/Ramakrishnavemuru#contribution-activity"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ramakrishnavemuru&amp;bg_color=0D1117&amp;color=F0F6FC&amp;title_color=67D8F2&amp;line=00B9DE&amp;point=67D8F2&amp;area=true&amp;area_color=164E83&amp;border_color=30363D&amp;radius=8&amp;custom_title=Contribution%20activity" alt="Recent GitHub contribution activity" width="100%" /></a>
 </p>
 
-[View actual contributions and activity on GitHub](https://github.com/Ramakrishnavemuru#contribution-activity) · [Browse repositories](https://github.com/Ramakrishnavemuru?tab=repositories)
-
-<sub>Cards use public data available to their providers; language share is repository code size, not proficiency. The GitHub profile is the source of record if a card is unavailable.</sub>
-
 ## Connect
 
 <p align="center">
