@@ -117,7 +117,7 @@ I'm open to investigating issues, fixing bugs, improving code quality and securi
   <a href="https://github.com/Ramakrishnavemuru"><img src="https://streak-stats.demolab.com/?user=Ramakrishnavemuru&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=00D9FF&amp;fire=67D8F2&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=67D8F2&amp;sideLabels=F0F6FC&amp;dates=AAB7C4&amp;border_radius=8" alt="GitHub contribution streak" width="490" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Ramakrishnavemuru#contribution-activity"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Ramakrishnavemuru&amp;bg_color=0D1117&amp;color=F0F6FC&amp;title_color=67D8F2&amp;line=00B9DE&amp;point=67D8F2&amp;area=true&amp;area_color=164E83&amp;border_color=30363D&amp;radius=8&amp;custom_title=Contribution%20activity" alt="Recent GitHub contribution activity" width="100%" /></a>
+  <a href="https://github.com/Ramakrishnavemuru#contribution-activity"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ramakrishnavemuru&amp;bg_color=0D1117&amp;color=F0F6FC&amp;title_color=67D8F2&amp;line=00B9DE&amp;point=67D8F2&amp;area=true&amp;area_color=164E83&amp;border_color=30363D&amp;radius=8&amp;custom_title=Contribution%20activity" alt="Recent GitHub contribution activity" width="100%" /></a>
 </p>
 
 [View actual contributions and activity on GitHub](https://github.com/Ramakrishnavemuru#contribution-activity) · [Browse repositories](https://github.com/Ramakrishnavemuru?tab=repositories)
