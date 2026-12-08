@@ -152,10 +152,6 @@ I build applications and study how they behave when things go wrong. I'm current
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/Ramakrishnavemuru"><img src="https://github-readme-stats.vercel.app/api?username=Ramakrishnavemuru&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0D1117&amp;title_color=67D8F2&amp;text_color=F0F6FC&amp;icon_color=00D9FF&amp;border_color=30363D&amp;border_radius=8" alt="GitHub statistics: stars, commits, pull requests and issues" width="410" /></a>
-  <a href="https://github.com/Ramakrishnavemuru?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramakrishnavemuru&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=67D8F2&amp;text_color=F0F6FC&amp;icon_color=00D9FF&amp;border_color=30363D&amp;border_radius=8" alt="Most used repository languages by code size" width="340" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/Ramakrishnavemuru"><img src="https://streak-stats.demolab.com/?user=Ramakrishnavemuru&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=00D9FF&amp;fire=67D8F2&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=67D8F2&amp;sideLabels=F0F6FC&amp;dates=AAB7C4&amp;border_radius=8" alt="GitHub contribution streak" width="490" /></a>
 </p>
 <p align="center">
