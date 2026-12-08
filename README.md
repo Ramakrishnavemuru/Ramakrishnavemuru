@@ -18,6 +18,50 @@
 
 ## Projects
 
+Cybersecurity, applied AI and software engineering projects, with architecture and reproducible setup notes.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Ramakrishnavemuru/Sentinel">Sentinel</a></h3>
+CVE investigations with bounded agents, vulnerability retrieval, patch evidence and PDF citations.
+<br /><br /><sub>FastAPI · LangGraph · Weaviate · React</sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Ramakrishnavemuru/Enterprise-Web-Security-Platform">Enterprise Web Security Platform</a></h3>
+Scoped local assessments, evidence review, scan comparison and PDF reporting.
+<br /><br /><sub>FastAPI · SQLAlchemy · React · Security testing</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Ramakrishnavemuru/Secure-API-Gateway">Secure API Gateway</a></h3>
+A local API lab comparing JWT sessions, ownership, role controls and intentionally vulnerable counterparts.
+<br /><br /><sub>Flask · JWT · OWASP API security · React</sub>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/Ramakrishnavemuru/Text2SQL-Lab">Text2SQL Lab</a></h3>
+Base-versus-LoRA SQL generation, recorded evaluation inspection and read-only demo queries.
+<br /><br /><sub>Qwen · PEFT · PyTorch · SQLGlot</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Ramakrishnavemuru/BroFarmAi">BroFarmAi</a></h3>
+Crop recommendation, plant-image classification and yield estimates using supplied local models.
+<br /><br /><sub>scikit-learn · Keras · CatBoost · React</sub>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/Ramakrishnavemuru/EEG-Stress-Detection">EEG Stress Detection</a></h3>
+An experimental EEG preprocessing and LSTM workflow with model and methodology notes.
+<br /><br /><sub>TensorFlow · SciPy · Streamlit · Signal processing</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Other projects</b></summary>
+
 <p align="center">
   <a href="https://github.com/Ramakrishnavemuru/Relaydot"><img src="assets/projects/relaydot.svg" width="48%" alt="Relaydot — Messaging, communities &amp; social feeds" /></a>
   <a href="https://github.com/Ramakrishnavemuru/School-ERP"><img src="assets/projects/saas-erp.svg" width="48%" alt="SaaS ERP — Five portals for academic workflows" /></a>
@@ -25,14 +69,6 @@
 <p align="center">
   <a href="https://github.com/Ramakrishnavemuru/crop-SIH-main"><img src="assets/projects/krishivaani.svg" width="48%" alt="KrishiVaani — Farmer interface &amp; soil experiments" /></a>
   <a href="https://github.com/Ramakrishnavemuru/Quantum-Secure-Web3"><img src="assets/projects/quantum-web3.svg" width="48%" alt="Quantum Secure Web3 — Experimental blockchain &amp; key management" /></a>
-</p>
-
-<details open>
-<summary><b>In the works</b> — upcoming repositories</summary>
-
-<p align="center">
-  <img src="assets/projects/sentinel.svg" width="48%" alt="Sentinel — Coming soon" />
-  <img src="assets/projects/text2sql.svg" width="48%" alt="Text2SQL Lab — Coming soon" />
 </p>
 
 </details>
