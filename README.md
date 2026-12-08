@@ -20,44 +20,18 @@
 
 Cybersecurity, applied AI and software engineering projects, with architecture and reproducible setup notes.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Ramakrishnavemuru/Sentinel">Sentinel</a></h3>
-CVE investigations with bounded agents, vulnerability retrieval, patch evidence and PDF citations.
-<br /><br /><sub>FastAPI · LangGraph · Weaviate · React</sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Ramakrishnavemuru/Enterprise-Web-Security-Platform">Enterprise Web Security Platform</a></h3>
-Scoped local assessments, evidence review, scan comparison and PDF reporting.
-<br /><br /><sub>FastAPI · SQLAlchemy · React · Security testing</sub>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3><a href="https://github.com/Ramakrishnavemuru/Secure-API-Gateway">Secure API Gateway</a></h3>
-A local API lab comparing JWT sessions, ownership, role controls and intentionally vulnerable counterparts.
-<br /><br /><sub>Flask · JWT · OWASP API security · React</sub>
-</td>
-<td valign="top">
-<h3><a href="https://github.com/Ramakrishnavemuru/Text2SQL-Lab">Text2SQL Lab</a></h3>
-Base-versus-LoRA SQL generation, recorded evaluation inspection and read-only demo queries.
-<br /><br /><sub>Qwen · PEFT · PyTorch · SQLGlot</sub>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3><a href="https://github.com/Ramakrishnavemuru/BroFarmAi">BroFarmAi</a></h3>
-Crop recommendation, plant-image classification and yield estimates using supplied local models.
-<br /><br /><sub>scikit-learn · Keras · CatBoost · React</sub>
-</td>
-<td valign="top">
-<h3><a href="https://github.com/Ramakrishnavemuru/EEG-Stress-Detection">EEG Stress Detection</a></h3>
-An experimental EEG preprocessing and LSTM workflow with model and methodology notes.
-<br /><br /><sub>TensorFlow · SciPy · Streamlit · Signal processing</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Ramakrishnavemuru/Sentinel"><img src="assets/projects/sentinel.svg" width="48%" alt="Sentinel — CVE investigations, retrieval &amp; patch evidence. FastAPI · LangGraph · Weaviate · React" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/Enterprise-Web-Security-Platform"><img src="assets/projects/enterprise-web-security.svg" width="48%" alt="Enterprise Web Security Platform — Scoped assessments, scan comparison &amp; reports. FastAPI · SQLAlchemy · React · Security testing" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Ramakrishnavemuru/Secure-API-Gateway"><img src="assets/projects/secure-api-gateway.svg" width="48%" alt="Secure API Gateway — JWT sessions, role controls &amp; ownership testing. Flask · JWT · OWASP API security · React" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/Text2SQL-Lab"><img src="assets/projects/text2sql.svg" width="48%" alt="Text2SQL Lab — Base vs. LoRA SQL generation &amp; evaluation. Qwen · PEFT · PyTorch · SQLGlot" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Ramakrishnavemuru/BroFarmAi"><img src="assets/projects/brofarmai.svg" width="48%" alt="BroFarmAi — Crop advice, plant classification &amp; yield estimates. scikit-learn · Keras · CatBoost · React" /></a>
+  <a href="https://github.com/Ramakrishnavemuru/EEG-Stress-Detection"><img src="assets/projects/eeg-stress-detection.svg" width="48%" alt="EEG Stress Detection — Experimental EEG preprocessing &amp; LSTM workflow. TensorFlow · SciPy · Streamlit · Signal processing" /></a>
+</p>
 
 <details>
 <summary><b>Other projects</b></summary>

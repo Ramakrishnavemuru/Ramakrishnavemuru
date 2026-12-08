@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="148" viewBox="0 0 420 148" role="img" aria-labelledby="title desc">
+<title id="title">Enterprise Web Security Platform</title><desc id="desc">Scoped assessments, scan comparison &amp; reports. FastAPI · SQLAlchemy · React · Security testing. Open repository.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1823"/><stop offset="1" stop-color="#102a39"/></linearGradient><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#7bc5d7" stroke-opacity=".07"/></pattern></defs>
+<rect x="1" y="1" width="418" height="146" rx="12" fill="url(#bg)" stroke="#355266"/><rect x="1" y="1" width="418" height="146" rx="12" fill="url(#grid)"/>
+<path d="M15 14v120" stroke="#32b9d4" stroke-width="2.5" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="29" y="27" font-size="10" letter-spacing="1.1" fill="#67d8f2" font-family="monospace">02 / WEB APPLICATION SECURITY</text>
+<text x="29" y="57" font-size="18" font-weight="700" fill="#f0f6fc">Enterprise Web Security Platform</text>
+<text x="29" y="82" font-size="12.6" fill="#d0dce5">Scoped assessments, scan comparison &amp; reports</text>
+<text x="29" y="102" font-size="11.4" fill="#a5bdcc">FastAPI · SQLAlchemy · React · Security testing</text>
+<text x="29" y="127" font-size="11" font-weight="700" fill="#67d8f2">VIEW REPOSITORY →</text></g>
+<g transform="translate(348 23) scale(.9)" stroke="#67d8f2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".85"><rect x="2" y="4" width="48" height="36" rx="5"/><path d="M2 13h48M8 8.5h1m5 0h1m5 0h1"/><path d="M26 19l11 4v8c0 8-11 14-11 14S15 39 15 31v-8l11-4z" fill="#102a39"/><path d="m21 31 4 4 7-8"/></g></svg>
